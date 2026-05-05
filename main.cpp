@@ -1,16 +1,42 @@
 #include <iostream>
+
 using namespace std;
-int main(){
+
+int main()
+{
  double base;
- int exponent;
- double result=1.0;
- int i =1;
- cout<<"enter the base number:";
+
+ double exponent;
+
+ double n;
+
+ double result = 1.0;
+
+ cout<<"Enter the base number please:";
+
  cin>>base;
- cout<<"enter the exponent number:";
+
+ cout<<"Enter the exponent number please:";
+
  cin>>exponent;
- while(i<=exponent){
+
+if(exponent<0) n=-exponent;
+
+else n=exponent;
+
+int i=1;
+
+while(i<=n){
+
     result=result*base;
-    i++;}
- cout<<"the result is:"<<result<< endl;
-return 0;}
+
+    i++;
+}
+    if(exponent<0)
+
+    result = 1 / result;
+
+cout<<"The result is:"<<result<<endl;
+
+    return 0;
+}
